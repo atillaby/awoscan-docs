@@ -34,6 +34,8 @@ AwoScan focuses on continuous digital improvement and competitive intelligence a
 | [Glossary](docs/glossary.md) | SEO, GEO, AI visibility and competitive intelligence terminology |
 | [Feedback and contributions](CONTRIBUTING.md) | Report documentation problems or suggest improvements |
 | [Security and privacy](SECURITY.md) | Handle sensitive reports responsibly |
+| [Community conduct](CODE_OF_CONDUCT.md) | Participate respectfully and safely |
+| [Accessibility](ACCESSIBILITY.md) | Report barriers in public documentation |
 
 ## Türkçe
 

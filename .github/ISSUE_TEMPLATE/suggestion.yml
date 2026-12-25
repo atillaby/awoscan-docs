@@ -1,0 +1,23 @@
+name: Product feedback
+description: Share a non-sensitive suggestion about AwoScan.
+title: "[Feedback]: "
+body:
+  - type: markdown
+    attributes:
+      value: "This issue is public. Do not include private account details, customer data, credentials, or security vulnerabilities."
+  - type: textarea
+    id: need
+    attributes:
+      label: What problem or need do you have?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What improvement would help?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional non-sensitive context (optional)

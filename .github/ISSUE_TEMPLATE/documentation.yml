@@ -1,0 +1,25 @@
+name: Documentation feedback
+description: Report an error, unclear explanation, or broken link in public documentation.
+title: "[Docs]: "
+body:
+  - type: markdown
+    attributes:
+      value: "This is a public issue. Do not include passwords, tokens, personal data, or security-sensitive details."
+  - type: input
+    id: page
+    attributes:
+      label: Page or link
+      description: Which public documentation page is affected?
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: What should be improved?
+      description: Explain the problem or suggested correction. Turkish or English is welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested change (optional)

@@ -7,6 +7,7 @@
 Public documentation · AWO Technologies</p>
 <p align="center">
   <a href="https://awoscan.com">Website</a> ·
+  <a href="https://github.com/awoscan">GitHub organization</a> ·
   <a href="docs/getting-started.md">Getting started</a> ·
   <a href="docs/integrations.md">Integrations</a> ·
   <a href="docs/glossary.md">Glossary</a> ·
@@ -44,7 +45,7 @@ AwoScan; arama motorları ve yapay zekâ destekli keşif sistemlerindeki görün
 - [Entegrasyonlar](docs/integrations.md#türkçe)
 - [Terimler sözlüğü](docs/glossary.md)
 - [Dokümantasyon geri bildirimi](CONTRIBUTING.md#türkçe)
-- [Resmî web sitesi](https://awoscan.com)
+- [Resmî web sitesi](https://awoscan.com) · [Kurumsal GitHub profili](https://github.com/awoscan)
 
 ## Repository scope
 

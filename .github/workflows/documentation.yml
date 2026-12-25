@@ -1,0 +1,69 @@
+name: Documentation checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out public documentation
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Verify documentation structure and local links
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          import re
+          from urllib.parse import unquote, urlsplit
+
+          root = pathlib.Path.cwd().resolve()
+          required = [
+              "README.md", "CONTRIBUTING.md", "SECURITY.md",
+              "CODE_OF_CONDUCT.md", "ACCESSIBILITY.md",
+              "docs/getting-started.md", "docs/integrations.md",
+              "docs/glossary.md",
+              ".github/ISSUE_TEMPLATE/documentation.yml",
+              ".github/ISSUE_TEMPLATE/suggestion.yml",
+              ".github/pull_request_template.md",
+          ]
+          problems = [
+              f"Missing required file: {name}"
+              for name in required
+              if not (root / name).is_file()
+          ]
+
+          for page in sorted(root.rglob("*.md")):
+              if ".git" in page.relative_to(root).parts:
+                  continue
+              content = page.read_text(encoding="utf-8")
+              targets = re.findall(r"\]\(([^)\n]+)\)", content)
+              targets += re.findall(r'href=["\']([^"\']+)["\']', content)
+              for target in targets:
+                  target = target.strip().strip("<>")
+                  parsed = urlsplit(target)
+                  if parsed.scheme or parsed.netloc or not parsed.path:
+                      continue
+                  local = (page.parent / unquote(parsed.path)).resolve()
+                  try:
+                      local.relative_to(root)
+                  except ValueError:
+                      problems.append(f"{page.relative_to(root)}: link escapes repository: {target}")
+                      continue
+                  if not local.exists():
+                      problems.append(f"{page.relative_to(root)}: missing link target: {target}")
+
+          if problems:
+              raise SystemExit("\n".join(problems))
+          print("Required community files and relative documentation links are present.")
+          PY

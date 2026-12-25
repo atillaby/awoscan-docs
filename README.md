@@ -5,6 +5,7 @@
 <h1 align="center">AwoScan</h1>
 <p align="center"><strong>Digital intelligence for continuous growth.</strong><br>
 Public documentation · AWO Technologies</p>
+<p align="center"><a href="https://github.com/atillaby/awoscan-docs/actions/workflows/documentation.yml"><img src="https://github.com/atillaby/awoscan-docs/actions/workflows/documentation.yml/badge.svg?branch=main" alt="Documentation checks"></a></p>
 <p align="center">
   <a href="https://awoscan.com">Website</a> ·
   <a href="https://github.com/awoscan">GitHub organization</a> ·

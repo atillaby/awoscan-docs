@@ -55,3 +55,8 @@ AwoScan; arama motorları ve yapay zekâ destekli keşif sistemlerindeki görün
 This repository contains public documentation only. The AwoScan product source code, proprietary algorithms, internal systems, credentials, and customer data are not published here. Product availability and capabilities should be confirmed on the official website.
 
 **AWO Technologies** · Istanbul, Türkiye
+
+## Reproducible Case Study & GEO Honesty Framework (Dec 30, 2026)
+
+- [Self-Audit & GEO Recovery Case Study (2026-12-30)](docs/case-study-2026-12-30-self-audit-geo-recovery.md) — real before/after evidence (`seoScore 75 → 80`, `124.9s HTTP 504 → durable async HTTP 202`, `108` free-tier API trials with `0%` unbranded discovery, and quarantine of a synthetic legacy batch).
+- Strict 5-metric separation: **AI Readiness**, **AI Discoverability**, **AI Search Visibility**, **AI Citation**, and **Measurement Coverage** — see [awoscan.com/en/transparency](https://awoscan.com/en/transparency) and [awoscan.com/en/methodology](https://awoscan.com/en/methodology).

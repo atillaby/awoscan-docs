@@ -60,3 +60,12 @@ This repository contains public documentation only. The AwoScan product source c
 
 - [Self-Audit & GEO Recovery Case Study (2026-12-30)](docs/case-study-2026-12-30-self-audit-geo-recovery.md) — real before/after evidence (`seoScore 75 → 80`, `124.9s HTTP 504 → durable async HTTP 202`, `108` free-tier API trials with `0%` unbranded discovery, and quarantine of a synthetic legacy batch).
 - Strict 5-metric separation: **AI Readiness**, **AI Discoverability**, **AI Search Visibility**, **AI Citation**, and **Measurement Coverage** — see [awoscan.com/en/transparency](https://awoscan.com/en/transparency) and [awoscan.com/en/methodology](https://awoscan.com/en/methodology).
+
+## Public Research & Methodology Library
+
+- [Self-Audit & GEO Recovery Case Study (2026-12-30)](docs/case-study-2026-12-30-self-audit-geo-recovery.md)
+- [SEO vs GEO Methodology (EN/TR)](docs/seo-vs-geo-methodology.md)
+- [AI Readiness vs AI Search Visibility (EN/TR)](docs/ai-readiness-vs-ai-search-visibility.md)
+- [AI Crawler Accessibility Research — 9,489 Domains (EN/TR)](docs/ai-crawler-accessibility-research.md)
+- [Sector-Level SEO & AI Readiness Benchmarks (Dec 2026, EN/TR)](docs/sector-seo-benchmark-research-2026.md)
+- [Transparent AI Measurement Methodology (EN/TR)](docs/transparent-ai-measurement-methodology.md)

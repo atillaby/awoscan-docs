@@ -69,3 +69,14 @@ This repository contains public documentation only. The AwoScan product source c
 - [AI Crawler Accessibility Research — 9,489 Domains (EN/TR)](docs/ai-crawler-accessibility-research.md)
 - [Sector-Level SEO & AI Readiness Benchmarks (Dec 2026, EN/TR)](docs/sector-seo-benchmark-research-2026.md)
 - [Transparent AI Measurement Methodology (EN/TR)](docs/transparent-ai-measurement-methodology.md)
+
+## Live Trust Center, Research Hub & Open Datasets (V7.0)
+
+- **Trust Center:** [English](https://awoscan.com/en/trust) · [Türkçe](https://awoscan.com/tr/trust)
+- **Research Hub (6 Bilingual Publications):** [English](https://awoscan.com/en/research) · [Türkçe](https://awoscan.com/tr/research)
+- **Anonymized Aggregate Datasets:**
+  - [Sector Benchmark Summary CSV](https://awoscan.com/research/datasets/sector-benchmark-summary-2026-12.csv) · [JSON](https://awoscan.com/research/datasets/sector-benchmark-summary-2026-12.json)
+  - [AI Brand Discovery Baseline CSV](https://awoscan.com/research/datasets/ai-brand-discovery-baseline-2026-12-30.csv) · [JSON](https://awoscan.com/research/datasets/ai-brand-discovery-baseline-2026-12-30.json)
+  - [Self-Audit Recovery CSV](https://awoscan.com/research/datasets/self-audit-recovery-2026-12-30.csv) · [JSON](https://awoscan.com/research/datasets/self-audit-recovery-2026-12-30.json)
+- **Open Reproduction Script (Node 18+):** [verify-public-ai-readiness.mjs](https://awoscan.com/research/scripts/verify-public-ai-readiness.mjs)
+- **External MCP Resource Index Reference:** [Kling AI MCP Resource Index (#awoscan)](https://klingai-developers.github.io/kling-ai-mcp/channels/resources/#awoscan) *(Public resource directory listing only; not a partnership, certification, or endorsement.)*
